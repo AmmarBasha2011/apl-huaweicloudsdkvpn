@@ -1,0 +1,20 @@
+{
+  "name": "huaweicloudsdkvpn",
+  "package": "huaweicloudsdkvpn",
+  "version": "1.0.0",
+  "title": "مكتبة huaweicloudsdkvpn — مكتبة huaweicloudsdkvpn للغة APL للغة APL",
+  "description": "مكتبة huaweicloudsdkvpn للغة APL. كلمات عربية للغة APL تلف حزمة huaweicloudsdkvpn.",
+  "entry": "huaweicloudsdkvpn_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "huaweicloudsdkvpn"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "huaweicloudsdkvpn"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-huaweicloudsdkvpn"
+}
