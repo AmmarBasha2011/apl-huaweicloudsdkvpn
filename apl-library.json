@@ -3,7 +3,7 @@
  "package": "huaweicloudsdkvpn",
  "version": "1.0.0",
  "title": "مكتبة huaweicloudsdkvpn للغة APL",
- "description": "مكتبة huaweicloudsdkvpn للغة APL. كلمات عربية للغة APL تلف حزمة huaweicloudsdkvpn.",
+ "description": "إدارة الشبكات الخاصة الافتراضية VPN من هواوي بأسماء عربية: المناطق والعميل غير المتزامن.",
  "entry": "huaweicloudsdkvpn_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
