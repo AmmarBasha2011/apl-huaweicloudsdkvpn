@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة huaweicloudsdkvpn للغة APL
 
 مكتبة huaweicloudsdkvpn للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `huaweicloudsdkvpn`.
